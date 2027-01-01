@@ -1,0 +1,27 @@
+{
+  "notebook": "YOLO_Object_Counting_Pythonic_MyWay.ipynb",
+  "executed_cells": [
+    2,
+    3,
+    5,
+    7,
+    9,
+    12,
+    14,
+    16,
+    18,
+    20
+  ],
+  "frames": 62,
+  "duration_s": 62.99,
+  "output_bytes": 1721834,
+  "status": "PASS",
+  "in": 2,
+  "out": 1,
+  "class_counts": {
+    "person": {
+      "IN": 2,
+      "OUT": 1
+    }
+  }
+}

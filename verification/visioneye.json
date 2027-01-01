@@ -1,0 +1,21 @@
+{
+  "notebook": "YOLO_VisionEye_Pythonic_MyWay.ipynb",
+  "executed_cells": [
+    2,
+    3,
+    5,
+    7,
+    9,
+    10,
+    13,
+    15,
+    17,
+    19
+  ],
+  "frames": 62,
+  "duration_s": 82.2,
+  "output_bytes": 2075756,
+  "status": "PASS",
+  "frames_with_detections": 62,
+  "max_tracks_in_frame": 23
+}

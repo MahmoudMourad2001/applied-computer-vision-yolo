@@ -1,0 +1,12 @@
+# CPU or CUDA PyTorch: install torch and torchvision for your runtime first.
+ultralytics==8.4.271
+opencv-python==5.1.0.95
+lap==0.5.14
+tqdm==4.70.2
+matplotlib
+pandas
+numpy
+pyyaml
+roboflow
+ipython
+jupyterlab
